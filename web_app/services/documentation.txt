@@ -1,0 +1,20 @@
+SDMX workflow
+Working with statistical data often includes some or all of the following steps. sdmx builds on SDMX features to make the steps straightforward:
+
+1. Choose a data provider.
+sdmx provides a built-in list of Data sources.
+
+2. Investigate what data is available.
+Using sdmx, download the catalogue of data flows available from the data provider and select a data flow for further inspection.
+
+3. Understand what form the data comes in.
+Using sdmx, download structure and metadata on the selected data flow and the data it contains, including the data structure definition, concepts, code lists and content constraints.
+
+4. Decide what data is required.
+Using sdmx, analyze the structural metadata, by directly inspecting objects or converting them to pandas types.
+
+5. Download the actual data.
+Using sdmx, specify the needed portions of the data from the data flow by constructing a selection (‘key’) of series and a period/time range. Then, retrieve the data using Client.get().
+
+6. Analyze or manipulate the data.
+Convert to pandas types using sdmx.to_pandas() and use the result in further Python code and scripts.

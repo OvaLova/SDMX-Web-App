@@ -1,0 +1,6 @@
+sdmx1
+torch_geometric
+requests-cache
+pydantic_settings
+uvicorn
+fastapi

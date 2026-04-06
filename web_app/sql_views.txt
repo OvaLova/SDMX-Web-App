@@ -1,0 +1,8 @@
+CREATE TEMP VIEW responses_local AS 
+SELECT key, 
+       datetime(expires, 'unixepoch', 'localtime') as expires_local,
+       CASE 
+           WHEN expires < strftime('%s', 'now') THEN 'TRUE' 
+           ELSE 'FALSE' 
+       END as has_expired
+FROM responses;

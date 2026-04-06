@@ -1,0 +1,63 @@
+# Database
+*.db
+*.sqlite
+*.sqlite3
+http_cache.sqlite
+http_cache.sqlite-journal
+
+# Logs
+*.log
+logfile*.log
+*.log.*
+
+# ================================
+# React / TypeScript Frontend
+# ================================
+# Dependencies
+node_modules/
+web_app/frontend/node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local build/
+
+# Vite
+.vite/
+
+# Misc
+.DS_Store
+*.pem
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+
+# ================================
+# Project specific
+# ================================
+# Cache files
+*.cache
+*.pyc
+http_cache.sqlite*
+*.sqlite
+
+# Experiment outputs
+experiments/results/
+experiments/logs/
+*.out
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# OS generated files
+.DS_Store
+.DS_Store?
+

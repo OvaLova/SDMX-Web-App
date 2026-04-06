@@ -1,0 +1,26 @@
+# Routing
+npm install react-router-dom
+
+# HTTP client
+npm install axios
+
+# UI components (choose one)
+npm install @mui/material @emotion/react @emotion/styled  # Material-UI
+# OR
+npm install antd  # Ant Design
+# OR
+npm install bootstrap react-bootstrap  # Bootstrap
+
+# State management (if needed)
+npm install zustand  # Simple state management
+# OR
+npm install @reduxjs/toolkit react-redux  # Redux Toolkit
+
+# Data visualization
+npm install recharts  # Charts
+# OR
+npm install visx  # More customizable
+
+# Utilities
+npm install date-fns  # Date handling
+npm install lodash  # Utility functions
